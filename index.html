@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pranjal Kumar - Full-Stack Developer & Cybersecurity Practitioner | 3D Interactive Portfolio" />
+  <meta name="author" content="Pranjal Kumar" />
+  <title>Pranjal Kumar | 3D Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Three.js Import Map -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.158.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.158.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- ============================================
+       LOADING SCREEN
+       ============================================ -->
+  <div id="loading-screen">
+    <div class="loading-particles" id="loading-particles"></div>
+    <div class="loading-content">
+      <span class="loading-avatar">👨‍💻</span>
+      <div class="loading-title">PRANJAL KUMAR</div>
+      <div class="loading-subtitle">Full-Stack Developer & Security Practitioner</div>
+      <div class="loading-bar-container">
+        <div class="loading-bar-track">
+          <div class="loading-bar-fill"></div>
+          <div class="loading-bar-glow"></div>
+        </div>
+        <div class="loading-percent">0%</div>
+      </div>
+      <div class="loading-status">> Initializing 3D world...</div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       CINEMATIC INTRO
+       ============================================ -->
+  <div id="cinematic-intro">
+    <div class="cinematic-bars top"></div>
+    <div class="intro-text-container">
+      <div class="intro-name">PRANJAL KUMAR</div>
+      <div class="intro-role">Full-Stack Developer · Cybersecurity · AI/ML</div>
+    </div>
+    <div class="cinematic-bars bottom"></div>
+  </div>
+
+  <!-- ============================================
+       THREE.JS CANVAS
+       ============================================ -->
+  <div id="canvas-container"></div>
+
+  <!-- ============================================
+       VISUAL OVERLAYS
+       ============================================ -->
+  <div class="scanlines"></div>
+  <div class="vignette"></div>
+
+  <!-- Corner decorations -->
+  <div class="corner-deco tl"></div>
+  <div class="corner-deco tr"></div>
+  <div class="corner-deco bl"></div>
+  <div class="corner-deco br"></div>
+
+  <!-- ============================================
+       HUD
+       ============================================ -->
+  <div id="hud">
+
+    <!-- Top Bar -->
+    <div id="top-bar">
+      <div class="top-bar-logo">PK<span>.dev</span></div>
+      <div class="top-bar-nav">
+        <!-- Nav dots injected by JS -->
+      </div>
+    </div>
+
+    <!-- Zone Indicator -->
+    <div id="zone-indicator">
+      <div class="zone-name">INTRO</div>
+    </div>
+
+    <!-- Scroll Hint -->
+    <div id="scroll-hint">
+      <div class="scroll-wheel">
+        <div class="scroll-dot"></div>
+      </div>
+      <div class="scroll-text">SCROLL TO EXPLORE</div>
+    </div>
+
+    <!-- Mouse Rotate Hint -->
+    <div id="mouse-hint">
+      <div class="mouse-icon"></div>
+      <div class="mouse-text">DRAG TO ROTATE</div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div id="progress-container">
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <div class="progress-zones" id="progress-zones">
+        <!-- Zone dots injected by JS -->
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============================================
+       CONTENT PANELS (injected by JS)
+       ============================================ -->
+  <div id="panels-container"></div>
+
+  <!-- ============================================
+       TOOLTIP
+       ============================================ -->
+  <div id="tooltip"></div>
+
+  <!-- ============================================
+       NOTIFICATION
+       ============================================ -->
+  <div id="notification"></div>
+
+  <!-- ============================================
+       MAIN SCRIPT
+       ============================================ -->
+  <script type="module" src="script.js"></script>
+
+  <!-- Loading screen particles (vanilla JS, no module needed) -->
+  <script>
+    // Create loading particles
+    const particleContainer = document.getElementById('loading-particles');
+    if (particleContainer) {
+      for (let i = 0; i < 20; i++) {
+        const p = document.createElement('div');
+        p.className = 'load-particle';
+        p.style.cssText = `
+          left: ${Math.random() * 100}%;
+          animation-duration: ${3 + Math.random() * 5}s;
+          animation-delay: ${Math.random() * 5}s;
+          width: ${2 + Math.random() * 4}px;
+          height: ${2 + Math.random() * 4}px;
+          opacity: ${0.3 + Math.random() * 0.7};
+          background: ${Math.random() > 0.5 ? '#a29bfe' : '#00cec9'};
+        `;
+        particleContainer.appendChild(p);
+      }
+    }
+
+    // Hide mouse hint after interaction
+    let mouseHintTimer;
+    document.addEventListener('mousedown', () => {
+      clearTimeout(mouseHintTimer);
+      mouseHintTimer = setTimeout(() => {
+        const hint = document.getElementById('mouse-hint');
+        if (hint) hint.classList.add('hidden');
+      }, 3000);
+    });
+
+    // Keyboard shortcuts
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown' || e.key === 's' || e.key === 'S') {
+        window.dispatchEvent(new WheelEvent('wheel', { deltaY: 100 }));
+      }
+      if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') {
+        window.dispatchEvent(new WheelEvent('wheel', { deltaY: -100 }));
+      }
+    });
+  </script>
+
+</body>
+</html>

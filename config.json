@@ -1,0 +1,189 @@
+{
+  "personal": {
+    "name": "Pranjal Kumar",
+    "title": "Full-Stack Developer & Cybersecurity Practitioner",
+    "avatar": "👨‍💻",
+    "bio": [
+      "Full-stack developer and cybersecurity practitioner with hands-on experience in React, JavaScript, Python, and AI/ML.",
+      "Completed 12+ labs on Google Cloud Platform and earned AWS Academy Cloud Foundations badge.",
+      "Holds multiple industry certifications including CCNA, Red Hat Linux, and Palo Alto Cybersecurity.",
+      "Built ML-powered and Generative AI projects with real-world impact."
+    ],
+    "stats": [
+      { "label": "Projects Built", "value": "10+" },
+      { "label": "Certifications", "value": "6+" },
+      { "label": "GCP Labs", "value": "12+" },
+      { "label": "Years Coding", "value": "3+" }
+    ]
+  },
+  "experience": [
+    {
+      "title": "Google Cloud Arcade Facilitator",
+      "company": "Google Cloud",
+      "period": "April 2025 – June 2025",
+      "description": "Completed 12+ hands-on labs on Google Cloud Platform covering Cloud Functions, API Management, Compute Engine, and Cloud Storage. Earned AWS Academy Cloud Foundations badge; demonstrated expertise in cloud-based application deployment and infrastructure management."
+    },
+    {
+      "title": "Web Development Intern",
+      "company": "Softpro India Computer Technologies (P) Ltd.",
+      "period": "July 2023 – September 2023",
+      "description": "Collaborated in an Agile team, participating in sprint planning and code reviews to ensure timely feature delivery. Developed 5+ responsive web pages using HTML5, CSS3, JavaScript, and Java — achieving 30% improvement in page load time through code optimization."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Fake News Detection System",
+      "description": "Built an ML model using TF-IDF vectorization and PassiveAggressiveClassifier, achieving 91%+ classification accuracy on test data. Implemented automated web scraping using Newspaper3k and BeautifulSoup to extract and preprocess article content.",
+      "emoji": "🔍",
+      "tags": ["Python", "Scikit-Learn", "TF-IDF", "ML", "NLP"],
+      "gradient": "linear-gradient(135deg, #667eea, #764ba2)"
+    },
+    {
+      "name": "AI Thumbnail Generator",
+      "description": "Built an AI-powered thumbnail generation platform integrating Generative AI APIs with a custom prompt engineering pipeline. Highlights real-world application of Generative AI, LLM-based prompt orchestration, and frontend development.",
+      "emoji": "🎨",
+      "tags": ["HTML", "CSS", "JavaScript", "Generative AI", "Prompt Engineering"],
+      "gradient": "linear-gradient(135deg, #f093fb, #f5576c)"
+    },
+    {
+      "name": "Responsive Web Portfolio",
+      "description": "Developed multiple responsive web applications using modern HTML5, CSS3, and JavaScript techniques. Achieved significant performance improvements through code optimization and best practices.",
+      "emoji": "🌐",
+      "tags": ["HTML5", "CSS3", "JavaScript", "React", "Bootstrap"],
+      "gradient": "linear-gradient(135deg, #4facfe, #00f2fe)"
+    },
+    {
+      "name": "Cloud Infrastructure Lab",
+      "description": "Hands-on implementation of cloud solutions on Google Cloud Platform including serverless functions, REST API management, compute instances, and scalable storage solutions.",
+      "emoji": "☁️",
+      "tags": ["GCP", "Cloud Functions", "API Management", "DevOps"],
+      "gradient": "linear-gradient(135deg, #43e97b, #38f9d7)"
+    },
+    {
+      "name": "Cybersecurity Toolkit",
+      "description": "Developed security assessment tools and practiced ethical hacking techniques including SOC fundamentals, web security analysis, and red/blue team exercises.",
+      "emoji": "🛡️",
+      "tags": ["Python", "Ethical Hacking", "Security", "Linux"],
+      "gradient": "linear-gradient(135deg, #fa709a, #fee140)"
+    },
+    {
+      "name": "RESTful API Backend",
+      "description": "Designed and implemented RESTful APIs using Node.js with database integration using MongoDB and MySQL. Applied Agile/Scrum methodologies for project management.",
+      "emoji": "⚡",
+      "tags": ["Node.js", "REST APIs", "MongoDB", "MySQL"],
+      "gradient": "linear-gradient(135deg, #a18cd1, #fbc2eb)"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend Development",
+      "items": [
+        { "name": "HTML5 / CSS3", "level": 95 },
+        { "name": "JavaScript (ES6+)", "level": 90 },
+        { "name": "React.js", "level": 82 },
+        { "name": "Bootstrap", "level": 85 }
+      ]
+    },
+    {
+      "category": "Backend & Languages",
+      "items": [
+        { "name": "Python", "level": 88 },
+        { "name": "Node.js", "level": 78 },
+        { "name": "Java", "level": 72 },
+        { "name": "C", "level": 70 }
+      ]
+    },
+    {
+      "category": "Cloud & DevOps",
+      "items": [
+        { "name": "Google Cloud Platform", "level": 85 },
+        { "name": "AWS (Cloud Foundations)", "level": 75 },
+        { "name": "Git / GitHub", "level": 90 },
+        { "name": "Linux (Red Hat)", "level": 80 }
+      ]
+    },
+    {
+      "category": "AI & Security",
+      "items": [
+        { "name": "Machine Learning", "level": 80 },
+        { "name": "Generative AI", "level": 78 },
+        { "name": "Ethical Hacking", "level": 75 },
+        { "name": "Cybersecurity", "level": 80 }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Technology (B.Tech) — Computer Science & Engineering",
+      "institution": "GL Bajaj Institute of Technology and Management",
+      "period": "Sept 2024 – June 2027",
+      "description": "Currently pursuing B.Tech in Computer Science & Engineering at Greater Noida, Uttar Pradesh. Focusing on advanced software development, algorithms, and emerging technologies.",
+      "icon": "🎓"
+    },
+    {
+      "degree": "Diploma in Information Technology",
+      "institution": "Government Polytechnic, Lucknow",
+      "period": "Oct 2021 – Sept 2024",
+      "description": "Completed Diploma in Information Technology from Government Polytechnic, Lucknow, Uttar Pradesh. Built strong foundation in programming, networking, and IT fundamentals.",
+      "icon": "📚"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CCNA: Introduction to Networks",
+      "issuer": "Cisco Networking Academy",
+      "icon": "🔗"
+    },
+    {
+      "name": "Introduction to Cybersecurity",
+      "issuer": "Cisco Networking Academy",
+      "icon": "🛡️"
+    },
+    {
+      "name": "Red Hat Linux Fundamentals (RH104 v9.1)",
+      "issuer": "Red Hat",
+      "icon": "🐧"
+    },
+    {
+      "name": "AWS Academy Graduate Cloud Foundations",
+      "issuer": "Amazon Web Services",
+      "icon": "☁️"
+    },
+    {
+      "name": "Cybersecurity Foundation",
+      "issuer": "Palo Alto Networks Cybersecurity Academy",
+      "icon": "🔒"
+    },
+    {
+      "name": "Cybersecurity Academy Orientation",
+      "issuer": "Palo Alto Networks",
+      "icon": "🎯"
+    }
+  ],
+  "contact": {
+    "greeting": "Let's Connect! 🚀",
+    "message": "I'm always open to exciting opportunities, collaborations, and conversations about technology, AI, and cybersecurity. Feel free to reach out!",
+    "links": [
+      {
+        "icon": "📧",
+        "text": "kumargpla343@gmail.com",
+        "url": "mailto:kumargpla343@gmail.com"
+      },
+      {
+        "icon": "💼",
+        "text": "linkedin.com/in/thepranjalkumar",
+        "url": "https://linkedin.com/in/thepranjalkumar"
+      },
+      {
+        "icon": "📱",
+        "text": "+91-7071077528",
+        "url": "tel:+917071077528"
+      },
+      {
+        "icon": "📍",
+        "text": "Prayagraj, Uttar Pradesh, India",
+        "url": "#"
+      }
+    ]
+  }
+}
